@@ -1,0 +1,34 @@
+# Environment variables and API keys
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+.venv/
+venv/
+ENV/
+
+# OAuth credentials (NEVER commit!)
+mcp_servers/*.json
+!mcp_servers/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Gradio temporary files
+flagged/
