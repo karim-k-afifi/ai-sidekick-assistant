@@ -1,6 +1,3 @@
-I can see the README.md has become corrupted with massive duplication. Here's the clean, complete README you should use:
-
-```markdown
 # 🤖 Sidekick - AI-Powered Personal Assistant
 
 An intelligent AI assistant built with **LangGraph**, **Google Gemini 2.5 Flash**, and **Gradio** that can search the web, browse websites, execute Python code, and manage files.
@@ -279,4 +276,3 @@ playwright install chromium
 ---
 
 **Built using LangGraph, Gemini 2.5 Flash, DuckDuckGo, and MCP**
-```
